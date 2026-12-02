@@ -77,7 +77,7 @@ export const Header = () => {
                   <Compass className="size-4.5" aria-hidden="true" />
                 </span>
                 <span className="font-display text-lg font-semibold tracking-tight text-forest sm:text-xl">
-                  Odisha Explorer AI
+                  DivinePath
                 </span>
               </Link>
 
